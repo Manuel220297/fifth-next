@@ -24,9 +24,12 @@ export const databases = new Databases(client);
 export const signInWithGoogle = async () => {
   await account.createOAuth2Session(
     OAuthProvider.Google,
-    `${window.location.origin}/`, // success redirect
+    `${window.location.origin}/dashboard`, // success redirect
     `${window.location.origin}/login` // failure redirect
   );
+  const user = await account.get();
+
+  return user;
 };
 
 interface QuestionInput {

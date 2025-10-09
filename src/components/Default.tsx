@@ -4,7 +4,7 @@ import Image from 'next/image';
 import React from 'react';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from './ui/dialog';
 import { LoginForm } from './login-form';
-import { DialogLogin } from './DialogLogin';
+import { DialogLogin } from './actions/DialogLogin';
 
 export const Default = () => {
   const { polls, loading, error, fetchPolls } = usePollStore();

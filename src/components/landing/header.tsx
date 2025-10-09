@@ -1,6 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { CheckCircle2 } from 'lucide-react';
-import { ThemeToggle } from './theme-toggle';
+import { ThemeToggle } from '../theme-toggle';
+import { DialogLogin } from '../actions/DialogLogin';
 
 export function Header() {
   return (
@@ -33,9 +34,11 @@ export function Header() {
           </nav>
 
           <div className='flex items-center gap-4'>
-            <Button variant='ghost' className='hidden sm:inline-flex'>
-              Log in
-            </Button>
+            <DialogLogin>
+              <Button variant='ghost' className='hidden sm:inline-flex'>
+                Log in
+              </Button>
+            </DialogLogin>
             <Button>Get started</Button>
             <ThemeToggle />
           </div>

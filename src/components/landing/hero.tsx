@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Sparkles } from 'lucide-react';
-import { BuiltWithAppwrite } from './BuiltWithAppwrite';
+import { BuiltWithAppwrite } from '../BuiltWithAppwrite';
 
 export function Hero() {
   return (

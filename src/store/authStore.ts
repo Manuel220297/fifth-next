@@ -24,7 +24,18 @@ export const useAuthStore = create<AuthState>((set, get) => ({
     try {
       set({ isLoading: true });
       console.log('🔵 Login Initializing');
-      await signInWithGoogle();
+      const user = await signInWithGoogle();
+      console.log('User🔵', user);
+
+      if (user) {
+        set({
+          user,
+          isAuthenticated: true,
+          isLoading: false,
+        });
+      } else {
+        throw new Error('Failed to get user account after OAuth');
+      }
     } catch (error: any) {
       console.error('Login error:', error);
       set({

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from './ui/dialog';
-import { LoginForm } from './login-form';
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from '../ui/dialog';
+import { LoginForm } from '../login-form';
 
 interface DialogLoginProps {
   /** Any React node to trigger the login popup — button, link, icon, etc. */

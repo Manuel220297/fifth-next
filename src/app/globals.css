@@ -42,15 +42,15 @@
 
 .dark {
   /* Appwrite-inspired dark mode colors with vibrant pink accents */
-  --background: oklch(0.12 0 0);
+  --background: oklch(18.762% 0.00404 285.935);
   --foreground: oklch(0.95 0 0);
-  --card: oklch(0.16 0 0);
+  --card: oklch(23.245% 0.00765 285.747);
   --card-foreground: oklch(0.95 0 0);
-  --popover: oklch(0.16 0 0);
+  --popover: oklch(23.245% 0.00765 285.747);
   --popover-foreground: oklch(0.95 0 0);
-  --primary: oklch(62.202% 0.24072 7.539);
-  --primary-foreground: oklch(0.12 0 0);
-  --secondary: oklch(0.2 0.01 343);
+  --primary: oklch(65.674% 0.23177 10.795);
+  --primary-foreground: oklch(18.762% 0.00404 285.935);
+  --secondary: oklch(0.25 0.01 343);
   --secondary-foreground: oklch(0.95 0 0);
   --muted: oklch(0.2 0.005 343);
   --muted-foreground: oklch(0.6 0 0);
@@ -58,22 +58,22 @@
   --accent-foreground: oklch(0.95 0 0);
   --destructive: oklch(0.55 0.25 27);
   --destructive-foreground: oklch(0.95 0 0);
-  --border: oklch(0.24 0.01 343);
-  --input: oklch(0.24 0.01 343);
-  --ring: oklch(62.202% 0.24072 7.539);
-  --chart-1: oklch(62.202% 0.24072 7.539);
+  --border: oklch(34.7% 0.014 339.796);
+  --input: oklch(33.136% 0.02995 292.761);
+  --ring: oklch(65.674% 0.23177 10.795);
+  --chart-1: oklch(65.674% 0.23177 10.795);
   --chart-2: oklch(0.6 0.2 280);
   --chart-3: oklch(0.65 0.18 220);
   --chart-4: oklch(0.7 0.15 180);
   --chart-5: oklch(0.75 0.12 140);
-  --sidebar: oklch(0.16 0 0);
+  --sidebar: oklch(23.245% 0.00765 285.747);
   --sidebar-foreground: oklch(0.95 0 0);
-  --sidebar-primary: oklch(62.202% 0.24072 7.539);
-  --sidebar-primary-foreground: oklch(0.12 0 0);
-  --sidebar-accent: oklch(0.2 0.01 343);
+  --sidebar-primary: oklch(65.674% 0.23177 10.795);
+  --sidebar-primary-foreground: oklch(18.762% 0.00404 285.935);
+  --sidebar-accent: oklch(0.25 0.01 343);
   --sidebar-accent-foreground: oklch(0.95 0 0);
-  --sidebar-border: oklch(0.24 0.01 343);
-  --sidebar-ring: oklch(62.202% 0.24072 7.539);
+  --sidebar-border: oklch(0.3 0.01 343);
+  --sidebar-ring: oklch(65.674% 0.23177 10.795);
 }
 
 @theme inline {

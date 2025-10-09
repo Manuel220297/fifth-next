@@ -2,11 +2,20 @@
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { useAuthStore } from '@/store/authStore';
 import { Info } from 'lucide-react';
 
 export function LoginForm() {
-  const handleGoogleSignIn = () => {
-    console.log('Google sign-in clicked');
+  const { login } = useAuthStore();
+
+  const handleGoogleSignIn = async () => {
+    try {
+      await login();
+      // Navigation will be handled by the OAuth callback
+    } catch (error: any) {
+      console.error('Login failed:', error.message);
+      alert('Login failed: ' + error.message);
+    }
   };
 
   return (
